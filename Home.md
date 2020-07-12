@@ -26,3 +26,5 @@ needs. Since this is a mobile application, users can access the system from any
 place at any time. The only requirement is a device with the application and an
 internet connection.
 
+![System orverview diagram](/S16115/Bookshop/wiki/images/b425b736-2af2-4de0-a197-c1c08dfb3324.jpg)
+
